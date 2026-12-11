@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GitSearch - GitHub User Search</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+
+        <div class="logo">
+            <span class="logo-icon">⌕</span>
+            <span>Akash Maurya GitSearch</span>
+        </div>
+
+        <button id="themeBtn" class="theme-btn" title="Toggle theme">
+            🌙
+        </button>
+
+    </header>
+
+
+    <!-- MAIN -->
+    <main>
+
+        <section class="hero">
+
+            <div class="github-logo">
+                <svg
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.67 1.25 3.32.96.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.73.8 1.18 1.82 1.18 3.08 0 4.42-2.69 5.39-5.25 5.67.41.35.77 1.04.77 2.1v3.11c0 .31.21.67.8.56C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5Z"
+                    />
+                </svg>
+            </div>
+
+            <h1>Search GitHub Users</h1>
+
+            <p class="subtitle">
+                Find GitHub profiles quickly and easily
+            </p>
+
+
+            <!-- SEARCH -->
+            <div class="search-container">
+
+                <div class="search-box">
+
+                    <span class="search-icon">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+                        </svg>
+                    </span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search GitHub username..."
+                        autocomplete="off"
+                    >
+
+                    <button
+                        id="clearBtn"
+                        class="clear-btn"
+                        title="Clear"
+                    >
+                        ×
+                    </button>
+
+                    <button
+                        id="searchBtn"
+                        class="search-btn"
+                    >
+                        Search
+                    </button>
+
+                </div>
+
+
+                <!-- SUGGESTIONS -->
+                <div
+                    id="suggestions"
+                    class="suggestions hidden"
+                ></div>
+
+            </div>
+
+
+            <div class="quick-search">
+
+                <span>Try:</span>
+
+                <button data-user="octocat">
+                    octocat
+                </button>
+
+                <button data-user="torvalds">
+                    torvalds
+                </button>
+
+                <button data-user="gaearon">
+                    gaearon
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- MESSAGE -->
+        <div id="message" class="message"></div>
+
+
+        <!-- LOADING -->
+        <div
+            id="loading"
+            class="loading hidden"
+        >
+            <div class="spinner"></div>
+            <p>Searching GitHub...</p>
+        </div>
+
+
+        <!-- RESULTS -->
+        <section
+            id="results"
+            class="results"
+        ></section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            GitSearch • Powered by GitHub API
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

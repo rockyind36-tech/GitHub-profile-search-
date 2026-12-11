@@ -1,0 +1,909 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   VARIABLES
+========================= */
+
+:root {
+
+    --bg: #ffffff;
+    --text: #202124;
+    --secondary: #5f6368;
+
+    --border: #dfe1e5;
+
+    --card: #ffffff;
+
+    --hover: #f1f3f4;
+
+    --button: #1a73e8;
+
+    --button-hover: #1765cc;
+
+    --shadow:
+        0 1px 6px rgba(32, 33, 36, 0.18);
+}
+
+
+body.dark {
+
+    --bg: #202124;
+    --text: #f1f3f4;
+    --secondary: #bdc1c6;
+
+    --border: #3c4043;
+
+    --card: #292a2d;
+
+    --hover: #303134;
+
+    --button: #8ab4f8;
+
+    --button-hover: #aecbfa;
+
+    --shadow:
+        0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: var(--bg);
+
+    color: var(--text);
+
+    min-height: 100vh;
+
+    transition:
+        background 0.25s,
+        color 0.25s;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.top-header {
+
+    height: 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 35px;
+
+    border-bottom:
+        1px solid var(--border);
+}
+
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 22px;
+
+    font-weight: 600;
+}
+
+
+.logo-icon {
+
+    font-size: 32px;
+
+    transform:
+        rotate(-15deg);
+}
+
+
+.theme-btn {
+
+    width: 42px;
+
+    height: 42px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    font-size: 19px;
+
+    transition: 0.2s;
+}
+
+
+.theme-btn:hover {
+
+    background: var(--hover);
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+main {
+
+    min-height:
+        calc(100vh - 130px);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    padding-top: 80px;
+
+    text-align: center;
+}
+
+
+.github-logo {
+
+    width: 70px;
+
+    height: 70px;
+
+    margin:
+        0 auto 20px;
+}
+
+
+.github-logo svg {
+
+    width: 100%;
+
+    height: 100%;
+
+    fill: var(--text);
+}
+
+
+h1 {
+
+    font-size: 38px;
+
+    font-weight: 400;
+
+    margin-bottom: 12px;
+}
+
+
+.subtitle {
+
+    color: var(--secondary);
+
+    font-size: 16px;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   SEARCH CONTAINER
+========================= */
+
+.search-container {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 700px;
+
+    margin: auto;
+}
+
+
+.search-box {
+
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 30px;
+
+    padding-left: 18px;
+
+    background: var(--bg);
+
+    transition:
+        box-shadow 0.2s,
+        border 0.2s;
+}
+
+
+.search-box:hover,
+.search-box:focus-within {
+
+    box-shadow: var(--shadow);
+
+    border-color: transparent;
+}
+
+
+/* =========================
+   SEARCH ICON
+========================= */
+
+.search-icon {
+
+    width: 22px;
+
+    height: 22px;
+
+    margin-right: 10px;
+}
+
+
+.search-icon svg {
+
+    width: 100%;
+
+    height: 100%;
+
+    fill: none;
+
+    stroke: var(--secondary);
+
+    stroke-width: 2;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.search-box input {
+
+    flex: 1;
+
+    height: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: var(--text);
+
+    font-size: 17px;
+
+    min-width: 0;
+}
+
+
+.search-box input::placeholder {
+
+    color: var(--secondary);
+}
+
+
+/* =========================
+   CLEAR
+========================= */
+
+.clear-btn {
+
+    display: none;
+
+    width: 38px;
+
+    height: 38px;
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--secondary);
+
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+
+.clear-btn.show {
+
+    display: block;
+}
+
+
+.clear-btn:hover {
+
+    color: var(--text);
+}
+
+
+/* =========================
+   SEARCH BUTTON
+========================= */
+
+.search-btn {
+
+    height: 44px;
+
+    margin-right: 7px;
+
+    padding: 0 22px;
+
+    border: none;
+
+    border-radius: 24px;
+
+    background: var(--button);
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.search-btn:hover {
+
+    background: var(--button-hover);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================
+   SUGGESTIONS
+========================= */
+
+.suggestions {
+
+    position: absolute;
+
+    top: 65px;
+
+    left: 0;
+
+    width: 100%;
+
+    background: var(--card);
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 15px;
+
+    box-shadow: var(--shadow);
+
+    overflow: hidden;
+
+    text-align: left;
+
+    z-index: 10;
+}
+
+
+.hidden {
+
+    display: none !important;
+}
+
+
+.suggestion {
+
+    padding: 14px 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    cursor: pointer;
+
+    color: var(--text);
+}
+
+
+.suggestion:hover {
+
+    background: var(--hover);
+}
+
+
+.suggestion-icon {
+
+    color: var(--secondary);
+
+    font-size: 18px;
+}
+
+
+/* =========================
+   QUICK SEARCH
+========================= */
+
+.quick-search {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+
+    margin-top: 20px;
+
+    color: var(--secondary);
+
+    font-size: 14px;
+}
+
+
+.quick-search button {
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--button);
+
+    cursor: pointer;
+
+    font-size: 14px;
+}
+
+
+.quick-search button:hover {
+
+    text-decoration: underline;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.message {
+
+    width: 90%;
+
+    max-width: 800px;
+
+    margin: 35px auto 0;
+
+    text-align: center;
+
+    color: #d93025;
+
+    font-size: 15px;
+}
+
+
+/* =========================
+   LOADING
+========================= */
+
+.loading {
+
+    text-align: center;
+
+    margin-top: 45px;
+
+    color: var(--secondary);
+}
+
+
+.spinner {
+
+    width: 38px;
+
+    height: 38px;
+
+    border:
+        4px solid var(--border);
+
+    border-top-color:
+        var(--button);
+
+    border-radius: 50%;
+
+    margin:
+        0 auto 12px;
+
+    animation:
+        spin 0.8s linear infinite;
+}
+
+
+@keyframes spin {
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================
+   RESULTS
+========================= */
+
+.results {
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin:
+        45px auto 60px;
+
+    display: grid;
+
+    gap: 20px;
+}
+
+
+/* =========================
+   PROFILE CARD
+========================= */
+
+.profile-card {
+
+    background: var(--card);
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    display: flex;
+
+    gap: 25px;
+
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+}
+
+
+.profile-card:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        var(--shadow);
+}
+
+
+/* =========================
+   AVATAR
+========================= */
+
+.profile-avatar {
+
+    width: 110px;
+
+    height: 110px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================
+   PROFILE INFO
+========================= */
+
+.profile-info {
+
+    flex: 1;
+
+    text-align: left;
+}
+
+
+.profile-name {
+
+    font-size: 25px;
+
+    margin-bottom: 4px;
+}
+
+
+.profile-username {
+
+    color: var(--secondary);
+
+    margin-bottom: 12px;
+}
+
+
+.profile-bio {
+
+    color: var(--secondary);
+
+    line-height: 1.5;
+
+    margin-bottom: 18px;
+}
+
+
+/* =========================
+   STATS
+========================= */
+
+.stats {
+
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 15px;
+}
+
+
+.stat {
+
+    padding:
+        8px 13px;
+
+    border-radius: 8px;
+
+    background: var(--hover);
+
+    font-size: 14px;
+}
+
+
+.stat strong {
+
+    font-size: 16px;
+}
+
+
+.stat span {
+
+    color: var(--secondary);
+
+    margin-left: 3px;
+}
+
+
+/* =========================
+   DETAILS
+========================= */
+
+.details {
+
+    display: flex;
+
+    gap: 18px;
+
+    flex-wrap: wrap;
+
+    color: var(--secondary);
+
+    font-size: 14px;
+
+    margin-bottom: 18px;
+}
+
+
+/* =========================
+   PROFILE BUTTON
+========================= */
+
+.profile-link {
+
+    display: inline-block;
+
+    padding:
+        10px 18px;
+
+    border-radius: 7px;
+
+    background: var(--button);
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+
+.profile-link:hover {
+
+    background: var(--button-hover);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    height: 60px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-top:
+        1px solid var(--border);
+
+    color: var(--secondary);
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .top-header {
+
+        padding: 0 18px;
+
+        height: 60px;
+    }
+
+
+    .logo {
+
+        font-size: 19px;
+    }
+
+
+    .hero {
+
+        padding-top: 50px;
+    }
+
+
+    h1 {
+
+        font-size: 29px;
+    }
+
+
+    .subtitle {
+
+        font-size: 14px;
+    }
+
+
+    .search-box {
+
+        height: auto;
+
+        min-height: 55px;
+
+        padding-left: 14px;
+    }
+
+
+    .search-box input {
+
+        font-size: 15px;
+    }
+
+
+    .search-btn {
+
+        padding: 0 15px;
+
+        font-size: 14px;
+    }
+
+
+    .profile-card {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+    }
+
+
+    .profile-info {
+
+        width: 100%;
+
+        text-align: center;
+    }
+
+
+    .stats,
+    .details {
+
+        justify-content: center;
+    }
+}
+
+
+@media (max-width: 420px) {
+
+    .search-icon {
+
+        display: none;
+    }
+
+
+    .search-btn {
+
+        padding: 0 12px;
+    }
+
+
+    .search-box input {
+
+        width: 100px;
+    }
+}
